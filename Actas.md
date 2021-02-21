@@ -114,3 +114,30 @@
 ### Acuerdos adoptados para la próxima reunión
 
 1. Completar las issues de documentación asignadas.
+
+## Acta 5
+
+### Fecha
+
+**21-02-2021**
+
+### Participantes
+
+1. Lucas
+1. Laura
+1. Javier
+1. Raúl
+1. Christian
+1. Gaspar
+
+### Revisiones
+
+1. Realización del acta.
+2. Comprobar las issues de documentación 0.1
+3. Revisión de las pull request
+
+
+
+### Acuerdos adoptados para la próxima reunión
+
+1. Completar las issues de documentación asignadas.
