@@ -135,9 +135,3 @@
 1. Realización del acta.
 2. Comprobar las issues de documentación 0.1
 3. Revisión de las pull request
-
-
-
-### Acuerdos adoptados para la próxima reunión
-
-1. Completar las issues de documentación asignadas.
