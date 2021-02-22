@@ -135,3 +135,29 @@
 1. Realización del acta.
 2. Comprobar las issues de documentación 0.1
 3. Revisión de las pull request
+
+## Acta 6
+
+### Fecha
+
+**22-02-2021**
+
+### Participantes
+
+1. Lucas
+1. Laura
+1. Javier
+1. Raúl
+1. Christian
+1. Gaspar
+
+### Revisiones
+
+1. Realización del acta.
+2. Revisión de la documentación realizada por cada miembro.
+
+
+### Acuerdos adoptados para la próxima reunión
+
+1. Realizar los cambios para arreglar los problemas vistos en la documentación, mediante issues que cada miembro se ha de asignar.
+2. Realizar una reunión de comprobación de los arreglos de la documentación realizados antes de la próxima reunión de clase.
