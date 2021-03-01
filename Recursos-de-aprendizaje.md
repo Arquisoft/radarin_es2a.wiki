@@ -5,6 +5,7 @@
 * https://solidproject.org/users/get-a-pod
 * https://linkeddata.github.io/rdflib.js/Documentation/webapp-intro.html
 * https://github.com/solid/profile-viewer-tutorial
+* https://aspgems.com/descubriendo-solid-inrupt/
 
 # React
 
