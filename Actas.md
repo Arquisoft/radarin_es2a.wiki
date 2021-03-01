@@ -190,5 +190,5 @@ Los integrantes nos reunimos para poner en común nuestra información y conocim
 
 ### Acuerdos adoptados para la próxima reunión
 
-1. Realizar los cambios para arreglar los problemas vistos en la documentación, mediante issues que cada miembro se ha de asignar.
-2. Realizar una reunión de comprobación de los arreglos de la documentación realizados antes de la próxima reunión de clase.
+1. Estudiar con detenimiento todas las tecnologías aportadas en recursos de aprendizaje .
+2. Corregir la documentación.
