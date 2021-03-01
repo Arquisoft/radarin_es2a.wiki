@@ -3,6 +3,8 @@
 * https://www.youtube.com/watch?v=OM6XIICm_qo
 * https://github.com/pglez82/solid-react-example
 * https://solidproject.org/users/get-a-pod
+* https://linkeddata.github.io/rdflib.js/Documentation/webapp-intro.html
+* https://github.com/solid/profile-viewer-tutorial
 
 # React
 
@@ -10,3 +12,6 @@
 * https://www.robinwieruch.de/react-folder-structure
 * https://www.youtube.com/watch?v=k0WnY0Hqe5c
 * https://material-ui.com/getting-started/installation/
+* https://youtu.be/NdwghbFNITY
+* https://youtube.com/playlist?list=PLUlw6638d2QZFbQfC3sB5mKWJUWr2HEkc
+* https://www.youtube.com/watch?v=ZWneTDjeBPU
