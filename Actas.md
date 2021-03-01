@@ -161,3 +161,34 @@
 
 1. Realizar los cambios para arreglar los problemas vistos en la documentación, mediante issues que cada miembro se ha de asignar.
 2. Realizar una reunión de comprobación de los arreglos de la documentación realizados antes de la próxima reunión de clase.
+
+## Acta 6
+
+### Fecha
+
+**01-03-2021**
+
+### Participantes
+
+1. Lucas
+1. Laura
+1. Javier
+1. Raúl
+1. Christian
+1. Gaspar
+
+### Revisiones
+
+1. Realización del acta.
+2. Recopilación de información de las tecnologías empleadas para el proyecto.
+
+
+### Resumen de la reunión
+
+Los integrantes nos reunimos para poner en común nuestra información y conocimiento general acerca de las tecnologías que vamos a emplear en el proyecto, actualizando los recursos de aprendizaje.
+
+
+### Acuerdos adoptados para la próxima reunión
+
+1. Realizar los cambios para arreglar los problemas vistos en la documentación, mediante issues que cada miembro se ha de asignar.
+2. Realizar una reunión de comprobación de los arreglos de la documentación realizados antes de la próxima reunión de clase.
