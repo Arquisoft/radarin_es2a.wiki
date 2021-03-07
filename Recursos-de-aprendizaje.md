@@ -13,6 +13,8 @@
 * https://www.robinwieruch.de/react-folder-structure
 * https://www.youtube.com/watch?v=k0WnY0Hqe5c
 
+* Webapp
+   * https://heartbeat.fritz.ai/how-to-build-a-web-app-with-react-native-b93575a16a5e
 * Componentes
   * https://material-ui.com/getting-started/installation/
   * https://reactnativeelements.com
