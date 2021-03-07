@@ -17,6 +17,11 @@
 
 * Configurar entorno
    * https://www.youtube.com/watch?v=BzhoyCeMbW4&list=LL&index=4
+   * Parte 1
+       * https://www.youtube.com/watch?v=lGxnOu-K4hU 
+   * Parte 2
+       * https://www.youtube.com/watch?v=BzhoyCeMbW4&list=LL&index=4
+
 
 * Webapp
    * https://heartbeat.fritz.ai/how-to-build-a-web-app-with-react-native-b93575a16a5e
