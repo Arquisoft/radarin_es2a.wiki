@@ -7,6 +7,8 @@
 * https://github.com/solid/profile-viewer-tutorial
 * https://aspgems.com/descubriendo-solid-inrupt/
 
+* Ejemplo de aplicaciones: https://inrupt.com/solidApps/solid-app-listing/ 
+
 # React Native
 
 * https://reactnative.dev/docs/getting-started
