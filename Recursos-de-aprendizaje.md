@@ -16,6 +16,7 @@
 * Componentes
   * https://material-ui.com/getting-started/installation/
   * https://reactnativeelements.com
+  * https://github.com/inrupt/solid-react-components
 
 * https://youtu.be/NdwghbFNITY
 * https://youtube.com/playlist?list=PLUlw6638d2QZFbQfC3sB5mKWJUWr2HEkc
