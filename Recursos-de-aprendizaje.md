@@ -7,12 +7,16 @@
 * https://github.com/solid/profile-viewer-tutorial
 * https://aspgems.com/descubriendo-solid-inrupt/
 
-# React
+# React Native
 
 * https://reactnative.dev/docs/getting-started
 * https://www.robinwieruch.de/react-folder-structure
 * https://www.youtube.com/watch?v=k0WnY0Hqe5c
-* https://material-ui.com/getting-started/installation/
+
+* Componentes
+  * https://material-ui.com/getting-started/installation/
+  * https://reactnativeelements.com
+
 * https://youtu.be/NdwghbFNITY
 * https://youtube.com/playlist?list=PLUlw6638d2QZFbQfC3sB5mKWJUWr2HEkc
 * https://www.youtube.com/watch?v=ZWneTDjeBPU
