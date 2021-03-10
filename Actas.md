@@ -219,3 +219,4 @@ tareas en grupos de 2 y de convocar una reunión para comprobar nuestro trabajo.
 ### Acuerdos adoptados para la próxima reunión
 
 1. Realizar los issues propuestos
+2. Cada equipo creara una rama donde desarrollara su parte de la aplicación
