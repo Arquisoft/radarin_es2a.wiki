@@ -192,3 +192,30 @@ Los integrantes nos reunimos para poner en común nuestra información y conocim
 
 1. Estudiar con detenimiento todas las tecnologías aportadas en recursos de aprendizaje .
 2. Corregir la documentación.
+
+**10-03-2021**
+
+### Participantes
+
+1. Lucas
+1. Laura
+1. Javier
+1. Raúl
+1. Christian
+1. Gaspar
+
+### Revisiones
+
+1. Realización del acta.
+2. Recopilación de información de las tecnologías empleadas para el proyecto.
+
+
+### Resumen de la reunión
+
+Nos reunimos para decidir hasta que punto debemos tener desarrollado el prototipo para la presentación del día 15. Decidimos agrupar las diferentes 
+tareas en grupos de 2 y de convocar una reunión para comprobar nuestro trabajo. También creamos issues en GitHub con el trabajo de cada equipo
+
+
+### Acuerdos adoptados para la próxima reunión
+
+1. Realizar los issues propuestos
