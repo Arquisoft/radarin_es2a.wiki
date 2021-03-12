@@ -22,7 +22,7 @@
    * Parte 2
        * https://www.youtube.com/watch?v=BzhoyCeMbW4&list=LL&index=4
 
-*react-google-maps
+* react-google-maps
    * https://www.youtube.com/watch?v=PuwGdowtm5s
 
 * Webapp
