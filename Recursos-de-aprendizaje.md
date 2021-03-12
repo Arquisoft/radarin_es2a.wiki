@@ -22,6 +22,8 @@
    * Parte 2
        * https://www.youtube.com/watch?v=BzhoyCeMbW4&list=LL&index=4
 
+#react-google-maps
+* https://www.youtube.com/watch?v=PuwGdowtm5s
 
 * Webapp
    * https://heartbeat.fritz.ai/how-to-build-a-web-app-with-react-native-b93575a16a5e
@@ -40,6 +42,3 @@
 * https://docs.docker.com/
 * https://hub.docker.com/search?q=&type=image
 
-
-#react-google-maps
-* https://www.youtube.com/watch?v=PuwGdowtm5s
