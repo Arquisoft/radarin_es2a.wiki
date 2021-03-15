@@ -220,3 +220,4 @@ tareas en grupos de 2 y de convocar una reunión para comprobar nuestro trabajo.
 
 1. Realizar los issues propuestos
 2. Cada equipo creara una rama donde desarrollara su parte de la aplicación
+3. La información recopilada se añadirá en la Wiki, en la página "Recursos de aprendizaje"
