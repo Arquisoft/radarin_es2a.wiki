@@ -221,3 +221,25 @@ tareas en grupos de 2 y de convocar una reunión para comprobar nuestro trabajo.
 
 1. Realizar los issues propuestos
 2. Cada equipo creara una rama donde desarrollara su parte de la aplicación
+
+**15-03-2021**
+
+### Participantes
+
+1. Lucas
+1. Laura
+1. Javier
+1. Raúl
+1. Christian
+1. Gaspar
+
+
+### Resumen de la reunión
+
+Tras la evaluación del prototipo, el equipo se plantea el reestructurar la aplicación con mongo db, utilizando solid para ofrecerle el nombre de usuario y su foto de perfil a la aplicación, manejando la lista de amigos, las peticiones y la ubicación del usuario con la api rest (actualizando constantemente la ubicación actual en el mapa) y mongodb para así tener una mayor fluidez en la aplicación.
+
+### Acuerdos adoptados para la próxima reunión
+
+1. Mejorar la funcionalidad de la aplicacion y el rendimiento de la misma
+
+
