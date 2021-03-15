@@ -192,6 +192,7 @@ Los integrantes nos reunimos para poner en común nuestra información y conocim
 
 1. Estudiar con detenimiento todas las tecnologías aportadas en recursos de aprendizaje .
 2. Corregir la documentación.
+3. La información recopilada se añadirá en la Wiki, en la página "Recursos de aprendizaje"
 
 **10-03-2021**
 
@@ -220,4 +221,3 @@ tareas en grupos de 2 y de convocar una reunión para comprobar nuestro trabajo.
 
 1. Realizar los issues propuestos
 2. Cada equipo creara una rama donde desarrollara su parte de la aplicación
-3. La información recopilada se añadirá en la Wiki, en la página "Recursos de aprendizaje"
