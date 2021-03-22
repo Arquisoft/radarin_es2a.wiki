@@ -242,4 +242,37 @@ Tras la evaluación del prototipo, el equipo se plantea el reestructurar la apli
 
 1. Mejorar la funcionalidad de la aplicacion y el rendimiento de la misma
 
+**22-03-2021**
+
+### Participantes
+
+1. Lucas
+1. Laura
+1. Javier
+1. Raúl
+1. Christian
+1. Gaspar
+
+
+### Resumen de la reunión
+ Estuvimos revisando el enunciado de la práctica y repensando cómo vamos a organizar el proyecto. Al final decidimos centrarnos en acabar la funcionalidad básica del sistema, y corregir la documentación correspondiente. Además de terminar tareas pendientes. 
+
+### Acuerdos adoptados para la próxima reunión
+
+* Tarea I: Añadir el uso de la base de datos y la rest API a la aplicación. (Lucas + Javier)
+  * Usuarios
+  * Ubicaciones
+  * Contactos
+
+* Tarea II: App móvil con react native (Christian + Gaspar)
+  * Enviar ubicación a base de datos mediante REST API.
+  * Mostrar notificaciones de amigos cercanos.
+
+* Tarea III: Añadir en la webapp el sistema de gestión del administrador. (Laura + Raúl)
+  * Administración de usuarios.
+  * Monitoreo del servidor (Número de usuarios conectados, errores reportados...).
+
+
+
+
 
