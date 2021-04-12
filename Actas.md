@@ -272,7 +272,41 @@ Tras la evaluación del prototipo, el equipo se plantea el reestructurar la apli
   * Administración de usuarios.
   * Monitoreo del servidor (Número de usuarios conectados, errores reportados...).
 
+**28-03-2021**
 
+### Participantes
+
+1. Lucas
+1. Laura
+1. Javier
+1. Raúl
+1. Christian
+1. Gaspar
+
+
+### Resumen de la reunión
+ Revision y explicacion de nuestro desarrollo en la app para el release, se explica la preferencia de uso de firebase y la falta de necesidad de la restapi, ademas de un ejemplo de un CRUD repository hecho por un integrante
+
+### Acuerdos adoptados para la próxima reunión
+Seguir trabajando y evolucionando el proyecto en las respectivas ramas
+
+**5-04-2021**
+
+### Participantes
+
+1. Lucas
+1. Laura
+1. Javier
+1. Raúl
+1. Christian
+1. Gaspar
+
+
+### Resumen de la reunión
+ Revisión y explicación de nuestro desarrollo en la app para el release
+
+### Acuerdos adoptados para la próxima reunión
+Seguir trabajando y evolucionando el proyecto en las respectivas ramas
 
 
 
