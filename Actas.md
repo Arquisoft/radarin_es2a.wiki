@@ -308,5 +308,26 @@ Seguir trabajando y evolucionando el proyecto en las respectivas ramas
 ### Acuerdos adoptados para la próxima reunión
 Seguir trabajando y evolucionando el proyecto en las respectivas ramas
 
+**16-04-2021**
+
+### Participantes
+
+1. Lucas
+1. Javier
+1. Christian
+1. Gaspar
+
+
+### Resumen de la reunión
+Alternativa para React Native (WebView)
+Login con SOLID
+El registro redirecciona al de SOLID (O ambas opciones)
+Los amigos se almacernarán en el POD.
+Arquitectura Parent children
+
+
+
+### Acuerdos adoptados para la próxima reunión
+
 
 
