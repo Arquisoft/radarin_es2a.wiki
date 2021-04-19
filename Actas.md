@@ -372,8 +372,7 @@ Seguir trabajando y evolucionando el proyecto en las respectivas ramas
 
 
 ### Resumen de la reunión
-* Acordamos una hora para la tutoría grupal.
-* Se pusieron en común los cambios.
+* Acordamos una hora para la tutoría grupal (Viernes 30 de 14-15h).
 * Acordamos el uso de Gatling para pruebas de carga.
 
 ### Acuerdos adoptados para la próxima reunión
