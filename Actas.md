@@ -319,12 +319,12 @@ Seguir trabajando y evolucionando el proyecto en las respectivas ramas
 
 
 ### Resumen de la reunión
-Alternativa para React Native (WebView)
-Login con SOLID alternativo a base de datos
-El registro redirecciona al de SOLID (O ambas opciones)
-Los amigos se almacenarán en el POD o habrá una vista de perfil.
-Arquitectura Parent children
-Dentro de la sesión se ha de intentar almacenar si el usuario ha iniciado sesión con solid o no.
+1. Alternativa para React Native (WebView)
+1. Login con SOLID alternativo a base de datos
+1. El registro redirecciona al de SOLID (O ambas opciones)
+1. Los amigos se almacenarán en el POD o habrá una vista de perfil.
+1. Arquitectura Parent children
+1. Dentro de la sesión se ha de intentar almacenar si el usuario ha iniciado sesión con solid o no.
 
 
 
