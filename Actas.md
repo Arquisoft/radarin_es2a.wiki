@@ -162,7 +162,7 @@
 1. Realizar los cambios para arreglar los problemas vistos en la documentación, mediante issues que cada miembro se ha de asignar.
 2. Realizar una reunión de comprobación de los arreglos de la documentación realizados antes de la próxima reunión de clase.
 
-## Acta 6
+## Acta 7
 
 ### Fecha
 
@@ -194,6 +194,10 @@ Los integrantes nos reunimos para poner en común nuestra información y conocim
 2. Corregir la documentación.
 3. La información recopilada se añadirá en la Wiki, en la página "Recursos de aprendizaje"
 
+## Acta 8
+
+### Fecha
+
 **10-03-2021**
 
 ### Participantes
@@ -222,6 +226,10 @@ tareas en grupos de 2 y de convocar una reunión para comprobar nuestro trabajo.
 1. Realizar los issues propuestos
 2. Cada equipo creara una rama donde desarrollara su parte de la aplicación
 
+## Acta 9
+
+### Fecha
+
 **15-03-2021**
 
 ### Participantes
@@ -241,6 +249,10 @@ Tras la evaluación del prototipo, el equipo se plantea el reestructurar la apli
 ### Acuerdos adoptados para la próxima reunión
 
 1. Mejorar la funcionalidad de la aplicacion y el rendimiento de la misma
+
+## Acta 10
+
+### Fecha
 
 **22-03-2021**
 
@@ -272,6 +284,11 @@ Tras la evaluación del prototipo, el equipo se plantea el reestructurar la apli
   * Administración de usuarios.
   * Monitoreo del servidor (Número de usuarios conectados, errores reportados...).
 
+
+## Acta 11
+
+### Fecha
+
 **28-03-2021**
 
 ### Participantes
@@ -290,6 +307,10 @@ Tras la evaluación del prototipo, el equipo se plantea el reestructurar la apli
 ### Acuerdos adoptados para la próxima reunión
 Seguir trabajando y evolucionando el proyecto en las respectivas ramas
 
+## Acta 12
+
+### Fecha
+
 **5-04-2021**
 
 ### Participantes
@@ -307,6 +328,10 @@ Seguir trabajando y evolucionando el proyecto en las respectivas ramas
 
 ### Acuerdos adoptados para la próxima reunión
 Seguir trabajando y evolucionando el proyecto en las respectivas ramas
+
+## Acta 13
+
+### Fecha
 
 **16-04-2021**
 
@@ -330,6 +355,9 @@ Seguir trabajando y evolucionando el proyecto en las respectivas ramas
 
 ### Acuerdos adoptados para la próxima reunión
 
+## Acta 16
+
+### Fecha
 
 **19-04-2021**
 
