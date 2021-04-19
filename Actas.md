@@ -331,4 +331,27 @@ Seguir trabajando y evolucionando el proyecto en las respectivas ramas
 ### Acuerdos adoptados para la próxima reunión
 
 
+**19-04-2021**
+
+### Participantes
+
+1. Lucas
+1. Laura
+1. Javier
+1. Raúl
+1. Christian
+1. Gaspar
+
+
+### Resumen de la reunión
+* Acordamos una hora para la tutoría grupal.
+* Se pusieron en común los cambios.
+* Acordamos el uso de Gatling para pruebas de carga.
+
+### Acuerdos adoptados para la próxima reunión
+* Raúl: Mirar perfiles POD
+* Laura: Notificaciones
+* Christian: Pruebas Gatling
+* Javi: Amigos 
+* Gaspar: css app Android
 
