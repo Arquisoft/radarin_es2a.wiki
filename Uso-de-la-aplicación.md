@@ -1,3 +1,6 @@
+### 
+admin (uo271314@uniovi.es:123456)
+usuario (lucas@developer.com:12345)
 # Ordenador
 
 ## Servidor heroku
